@@ -1,11 +1,24 @@
 ## Hi there 👋
 # 👋 Hi! I'm Shreyash Hedaoo
 
-🌟 Data Analytics & Machine Learning Enthusiast  
-📊 Learning SQL, Python, Power BI, Git/GitHub  
-🧠 Building real-world ML & SQL projects  
-🔥 Documenting my learning journey through consistency  
+📊 Data Analytics & Machine Learning | Data Analyst Intern (1 Year)
 
+I am a Data Analytics and Machine Learning enthusiast with 1 year of hands-on internship experience working on real-world data problems. I actively build, document, and maintain projects focused on SQL, Python, Power BI, and Machine Learning, with a strong emphasis on business and financial use cases.
+
+🔹 What I Work On
+
+📈 Power BI Dashboards – KPI tracking, trend analysis, DAX measures, and interactive reports
+
+🧮 SQL Projects – Data extraction, joins, subqueries, CTEs, and performance optimization
+
+🐍 Python Analytics – Data cleaning, EDA, automation, and visualization using Pandas & NumPy
+
+🤖 Machine Learning – Regression & classification models, preprocessing, evaluation
+
+🔁 End-to-End Pipelines – From raw data → insights → dashboards/models
+🔹 Tools & Technologies
+
+Power BI | SQL | Python | Advanced Excel | Machine Learning |
 ---
 
 
