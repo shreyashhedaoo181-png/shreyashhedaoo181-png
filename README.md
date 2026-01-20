@@ -8,13 +8,6 @@
 
 ---
 
-## 🧑‍💻 About Me
-
-- Learning SQL one query at a time  
-- Exploring Machine Learning & Data Science  
-- Constantly improving Git & GitHub workflow  
-- Building beginner to advanced data projects  
-- Passionate about clean data & clear insights  
 
 ---
 
