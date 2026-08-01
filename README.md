@@ -1,67 +1,52 @@
 ## Hi there 👋
 # 👋 Hi! I'm Shreyash Hedaoo
 
-📊 Data Analytics & Machine Learning | Data Analyst Intern (1 Year)
+📊 Investment Banking | Data Analytics | Machine Learning
 
-I am a Data Analytics and Machine Learning enthusiast with 1 year of hands-on internship experience working on real-world data problems. I actively build, document, and maintain projects focused on SQL, Python, Power BI, and Machine Learning, with a strong emphasis on business and financial use cases.
+I am an aspiring Investment Banking and Data Analytics professional passionate about leveraging financial analysis, data analytics, and machine learning to solve complex business challenges. My work focuses on developing end-to-end analytical solutions, building financial models, performing valuation and equity research, and creating interactive dashboards that support strategic decision-making.
 
-🔹 What I Work On
+🔹 Core Expertise
 
-📈 Power BI Dashboards – KPI tracking, trend analysis, DAX measures, and interactive reports
+💼 Investment Banking
 
-🧮 SQL Projects – Data extraction, joins, subqueries, CTEs, and performance optimization
+Financial Modeling
+Company Valuation
+Comparable Company Analysis (Comps)
+Financial Statement Analysis
+Ratio Analysis
+Equity Research
 
-🐍 Python Analytics – Data cleaning, EDA, automation, and visualization using Pandas & NumPy
+📊 Data Analytics
 
-🤖 Machine Learning – Regression & classification models, preprocessing, evaluation
+Interactive Power BI Dashboards
+Business Intelligence & KPI Reporting
+SQL Query Optimization
+Data Cleaning & Transformation
+Advanced Excel & Power Query
 
-🔁 End-to-End Pipelines – From raw data → insights → dashboards/models
-🔹 Tools & Technologies
+🐍 Python & Machine Learning
 
-Power BI | SQL | Python | Advanced Excel | Machine Learning |
----
+Exploratory Data Analysis (EDA)
+Data Preprocessing
+Predictive Modeling
+Regression & Classification
+Model Evaluation & Feature Engineering
 
+🔄 End-to-End Analytics
 
----
+Data Collection
+ETL & Data Transformation
+Financial & Business Analysis
+Dashboard Development
+Insight Generation & Reporting
+🔹 Technologies
 
-## 🛠 Tech & Tools I Use
+Programming: Python, SQL
 
-- SQL  
-- Python  
-- Machine Learning  
-- Power BI  
-- Excel  
-- Git & GitHub  
-- VS Code
-- INVESTMENT BANKING
+Analytics: Power BI, Advanced Excel, Power Query, DAX
 
----
+Machine Learning: Pandas, NumPy, Scikit-learn, Matplotlib
 
-## 🚀 Current Focus
+Finance: Financial Modeling, Valuation, Financial Statement Analysis, Comparable Company Analysis (Comps), Equity Research
 
-- Building ML projects (Fraud Detection, Stock Prediction, Churn Model)  
-- Strengthening SQL fundamentals  
-- Uploading projects consistently on GitHub  
-- Improving problem-solving & analytics skills  
-
----
-
-## 📫 Connect With Me
-
-📧 Email: shreyash.hedaoo@yahoo.com
-🔗 LinkedIn: www.linkedin.com/in/shreyash-hedaoo-745960234
-
-<!--
-**shreyashhedaoo181-png/shreyashhedaoo181-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools: Git, GitHub, MySQL
