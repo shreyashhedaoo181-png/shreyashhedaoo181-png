@@ -32,7 +32,8 @@ Power BI | SQL | Python | Advanced Excel | Machine Learning |
 - Power BI  
 - Excel  
 - Git & GitHub  
-- VS Code  
+- VS Code
+- INVESTMENT BANKING
 
 ---
 
